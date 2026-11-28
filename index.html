@@ -26,21 +26,20 @@
     }
     .nav-bar {
       display: flex; align-items: center; justify-content: space-between;
-      padding: 12px 20px; max-width: 1080px; margin: 0 auto;
+      padding: 14px 20px; max-width: 1080px; margin: 0 auto;
     }
-    .brand { display: flex; align-items: center; gap: 12px; }
-    .brand-logo-wrap {
-      background: #FFFFFF;
-      border-radius: 12px;
-      padding: 4px 10px;
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand-icon {
+      width: 38px; height: 38px; border-radius: 50%;
+      overflow: hidden; background: #FFFFFF;
+      border: 2px solid #2ECC71;
       display: flex; align-items: center; justify-content: center;
-      box-shadow: 0 0 18px rgba(46, 204, 113, 0.35);
-      border: 1.5px solid #2ECC71;
+      box-shadow: 0 0 16px rgba(46, 204, 113, 0.4);
     }
-    .brand-logo-wrap img {
-      height: 36px; width: auto; display: block; object-fit: contain;
+    .brand-icon img {
+      width: 155%; height: 155%; object-fit: contain;
     }
-    .brand-title { font-size: 17px; font-weight: 800; color: #FFFFFF; letter-spacing: 1px; line-height: 1.1; }
+    .brand-title { font-size: 18px; font-weight: 800; color: #FFFFFF; letter-spacing: 1px; line-height: 1.1; }
     .brand-sub { font-size: 10px; font-weight: 700; color: #2ECC71; letter-spacing: 2px; text-transform: uppercase; }
     .nav-links { display: flex; gap: 18px; font-size: 13px; color: #CBD5E1; align-items: center; }
     .nav-links a:hover { color: #2ECC71; }
@@ -51,20 +50,22 @@
 
     /* Hero */
     .hero {
-      text-align: center; padding: 48px 20px 70px;
+      text-align: center; padding: 42px 20px 68px;
       background: radial-gradient(circle at 50% 15%, rgba(46, 204, 113, 0.16) 0%, rgba(0, 229, 255, 0.06) 40%, #08121E 75%);
     }
-    .hero-emblem {
-      display: inline-block;
-      background: #FFFFFF;
-      padding: 14px 26px;
-      border-radius: 22px;
-      margin-bottom: 24px;
-      border: 2px solid rgba(46, 204, 113, 0.65);
-      box-shadow: 0 12px 40px rgba(46, 204, 113, 0.25);
+    /* Circular Luxury Seal - No Boxy Look */
+    .hero-seal {
+      width: 148px; height: 148px;
+      margin: 0 auto 24px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #FFFFFF 64%, #E8F8F0 100%);
+      border: 3px solid #2ECC71;
+      box-shadow: 0 0 45px rgba(46, 204, 113, 0.35), inset 0 0 15px rgba(46, 204, 113, 0.15);
+      display: flex; align-items: center; justify-content: center;
+      overflow: hidden; padding: 10px;
     }
-    .hero-emblem img {
-      height: 82px; width: auto; display: block; margin: 0 auto; object-fit: contain;
+    .hero-seal img {
+      width: 100%; height: 100%; object-fit: contain;
     }
     .badge {
       display: inline-flex; align-items: center; gap: 8px;
@@ -102,7 +103,7 @@
     }
 
     /* Cards */
-    .section { padding: 54px 20px; }
+    .section { padding: 50px 20px; }
     .section-head { text-align: center; margin-bottom: 34px; }
     .section-head h2 { font-size: 28px; font-weight: 800; color: #FFFFFF; margin-bottom: 8px; }
     .section-head p { color: #94A3B8; font-size: 14px; }
@@ -141,18 +142,33 @@
       line-height: 2;
     }
 
-    /* Contact & Footer */
+    /* Contact Section */
     .contact-card {
-      background: rgba(17, 34, 54, 0.8); border: 1px solid rgba(255,255,255,0.1);
-      border-radius: 22px; padding: 32px 20px; text-align: center;
+      background: linear-gradient(145deg, rgba(17, 34, 54, 0.92), rgba(10, 22, 38, 0.95));
+      border: 1px solid rgba(46, 204, 113, 0.35);
+      border-radius: 24px; padding: 36px 24px; text-align: center;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
     }
+    .contact-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px; max-width: 720px; margin: 24px auto; text-align: left;
+    }
+    .info-box {
+      background: rgba(8, 18, 30, 0.75);
+      border: 1px solid rgba(46, 204, 113, 0.22);
+      border-radius: 14px; padding: 16px;
+    }
+    .info-label { font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px; color: #2ECC71; font-weight: 700; }
+    .info-val { font-size: 14px; color: #FFFFFF; font-weight: 600; margin-top: 4px; }
     .mail-btn {
-      display: inline-block; margin-top: 14px; padding: 11px 24px; border-radius: 12px;
-      background: rgba(46, 204, 113, 0.15); border: 1px solid #2ECC71;
-      color: #2ECC71; font-weight: 700; font-size: 14px;
+      display: inline-block; margin-top: 10px; padding: 14px 30px; border-radius: 14px;
+      background: linear-gradient(135deg, #2ECC71, #27AE60);
+      color: #08121E; font-weight: 800; font-size: 14px;
+      box-shadow: 0 8px 24px rgba(46, 204, 113, 0.28);
     }
     .disclaimer {
-      max-width: 680px; margin: 22px auto 0; font-size: 12px; color: #94A3B8;
+      max-width: 680px; margin: 26px auto 0; font-size: 12px; color: #94A3B8;
+      border-top: 1px solid rgba(255,255,255,0.08); padding-top: 18px;
     }
     footer {
       border-top: 1px solid rgba(255,255,255,0.08);
@@ -169,8 +185,8 @@
   <header>
     <div class="nav-bar">
       <a href="index.html" class="brand">
-        <div class="brand-logo-wrap">
-          <img src="ZVNX-logo-design.png" alt="ZNVX Wellness" />
+        <div class="brand-icon">
+          <img src="ZVNX-logo-design.png" alt="ZNVX" />
         </div>
         <div>
           <div class="brand-title">ZNVX</div>
@@ -187,10 +203,9 @@
 
   <section class="hero">
     <div class="container">
-      <div class="hero-emblem">
+      <div class="hero-seal">
         <img src="ZVNX-logo-design.png" alt="ZNVX Wellness International Pvt Ltd" />
       </div>
-      <br />
       <div class="badge">
         <span class="dot"></span>
         100% Offline Rust Acoustic Engine • Coming Soon
@@ -223,25 +238,3 @@
         <p>Instant camera-assisted wellness pulse rhythm check that gently tunes acoustic pacing to match your relaxation session.</p>
       </div>
       <div class="card">
-        <div class="pill-icon">0%</div>
-        <h3>Encrypted Offline Vault</h3>
-        <p>Your wellness sessions and custom seed codes stay encrypted locally on your device. We never sell or harvest personal biometric data.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="safety" class="section container">
-    <div class="banner">
-      <div class="banner-text">
-        <span class="tag">Sensory Sanctuary™ &amp; Safe-Care Guard</span>
-        <h3>Designed to Protect Ears, Eyes &amp; Sleep</h3>
-        <p>Built-in 60% safe volume limiter, 800Hz gentle night-EQ, zero-blue-light dark interface, and one-tap Airplane Mode support for a peaceful, radiation-free night routine.</p>
-      </div>
-      <div class="check-box">
-        ✓ 60% Safe Volume Lock<br>
-        ✓ 45-Min Smart Auto-Fade<br>
-        ✓ Zero-Blue-Light Night UI
-      </div>
-    </div>
-  </section>
-
