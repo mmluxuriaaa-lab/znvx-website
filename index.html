@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ZNVX Wellness — Acoustic Precision & Bio-Adaptive Calm</title>
+  <link rel="icon" type="image/png" href="ZNVX-logo-design.png" />
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -19,24 +20,28 @@
     /* Header */
     header {
       position: sticky; top: 0; z-index: 50;
-      background: rgba(8, 18, 30, 0.92);
+      background: rgba(8, 18, 30, 0.94);
       backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(255,255,255,0.08);
+      border-bottom: 1px solid rgba(46, 204, 113, 0.18);
     }
     .nav-bar {
       display: flex; align-items: center; justify-content: space-between;
-      padding: 14px 20px; max-width: 1080px; margin: 0 auto;
+      padding: 12px 20px; max-width: 1080px; margin: 0 auto;
     }
-    .brand { display: flex; align-items: center; gap: 10px; }
-    .logo-box {
-      width: 38px; height: 38px; border-radius: 11px;
-      background: linear-gradient(135deg, #2ECC71, #00E5FF);
-      color: #08121E; font-weight: 900; font-size: 20px;
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-logo-wrap {
+      background: #FFFFFF;
+      border-radius: 12px;
+      padding: 4px 10px;
       display: flex; align-items: center; justify-content: center;
-      box-shadow: 0 0 20px rgba(46, 204, 113, 0.35);
+      box-shadow: 0 0 18px rgba(46, 204, 113, 0.35);
+      border: 1.5px solid #2ECC71;
     }
-    .brand-title { font-size: 18px; font-weight: 800; color: #FFFFFF; letter-spacing: 1px; line-height: 1.1; }
-    .brand-sub { font-size: 10px; font-weight: 700; color: #2ECC71; letter-spacing: 2.5px; text-transform: uppercase; }
+    .brand-logo-wrap img {
+      height: 36px; width: auto; display: block; object-fit: contain;
+    }
+    .brand-title { font-size: 17px; font-weight: 800; color: #FFFFFF; letter-spacing: 1px; line-height: 1.1; }
+    .brand-sub { font-size: 10px; font-weight: 700; color: #2ECC71; letter-spacing: 2px; text-transform: uppercase; }
     .nav-links { display: flex; gap: 18px; font-size: 13px; color: #CBD5E1; align-items: center; }
     .nav-links a:hover { color: #2ECC71; }
     .btn-sm {
@@ -46,27 +51,39 @@
 
     /* Hero */
     .hero {
-      text-align: center; padding: 64px 20px 72px;
+      text-align: center; padding: 48px 20px 70px;
       background: radial-gradient(circle at 50% 15%, rgba(46, 204, 113, 0.16) 0%, rgba(0, 229, 255, 0.06) 40%, #08121E 75%);
+    }
+    .hero-emblem {
+      display: inline-block;
+      background: #FFFFFF;
+      padding: 14px 26px;
+      border-radius: 22px;
+      margin-bottom: 24px;
+      border: 2px solid rgba(46, 204, 113, 0.65);
+      box-shadow: 0 12px 40px rgba(46, 204, 113, 0.25);
+    }
+    .hero-emblem img {
+      height: 82px; width: auto; display: block; margin: 0 auto; object-fit: contain;
     }
     .badge {
       display: inline-flex; align-items: center; gap: 8px;
       padding: 7px 16px; border-radius: 99px;
       background: rgba(17, 34, 54, 0.85);
       border: 1px solid rgba(46, 204, 113, 0.3);
-      color: #2ECC71; font-size: 12px; font-weight: 600; margin-bottom: 24px;
+      color: #2ECC71; font-size: 12px; font-weight: 600; margin-bottom: 20px;
     }
     .dot { width: 8px; height: 8px; border-radius: 50%; background: #2ECC71; }
     h1 {
-      font-size: clamp(32px, 6vw, 54px); font-weight: 900; color: #FFFFFF;
-      line-height: 1.15; margin-bottom: 20px; letter-spacing: -0.5px;
+      font-size: clamp(30px, 6vw, 52px); font-weight: 900; color: #FFFFFF;
+      line-height: 1.15; margin-bottom: 18px; letter-spacing: -0.5px;
     }
     .gradient-text {
       background: linear-gradient(90deg, #2ECC71, #00E5FF);
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
     .hero p {
-      max-width: 640px; margin: 0 auto 32px; color: #CBD5E1; font-size: 16px;
+      max-width: 640px; margin: 0 auto 30px; color: #CBD5E1; font-size: 16px;
     }
     .cta-group { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
     .btn-primary {
@@ -85,8 +102,8 @@
     }
 
     /* Cards */
-    .section { padding: 56px 20px; }
-    .section-head { text-align: center; margin-bottom: 36px; }
+    .section { padding: 54px 20px; }
+    .section-head { text-align: center; margin-bottom: 34px; }
     .section-head h2 { font-size: 28px; font-weight: 800; color: #FFFFFF; margin-bottom: 8px; }
     .section-head p { color: #94A3B8; font-size: 14px; }
     .grid {
@@ -152,7 +169,9 @@
   <header>
     <div class="nav-bar">
       <a href="index.html" class="brand">
-        <div class="logo-box">Z</div>
+        <div class="brand-logo-wrap">
+          <img src="ZNVX-logo-design.png" alt="ZNVX Wellness" />
+        </div>
         <div>
           <div class="brand-title">ZNVX</div>
           <div class="brand-sub">Wellness</div>
@@ -168,6 +187,10 @@
 
   <section class="hero">
     <div class="container">
+      <div class="hero-emblem">
+        <img src="ZNVX-logo-design.png" alt="ZNVX Wellness International Pvt Ltd" />
+      </div>
+      <br />
       <div class="badge">
         <span class="dot"></span>
         100% Offline Rust Acoustic Engine • Launching Jan 15, 2027
@@ -222,16 +245,5 @@
     </div>
   </section>
 
-  <section id="contact" class="section container">
-    <div class="contact-card">
-      <h3 style="color:#fff; font-size:22px; font-weight:800;">Corporate &amp; Support Inquiries</h3>
-      <p style="color:#CBD5E1; font-size:14px; margin-top:6px;">ZNVX Wellness International Private Limited • Ahmedabad, Gujarat, India</p>
-      <a href="mailto:founder@znvxtech.com" class="mail-btn">founder@znvxtech.com</a>
-      <p class="disclaimer">
-        <strong>Wellness Disclaimer:</strong> ZNVX Wellness is designed strictly for general relaxation, mindfulness, and acoustic comfort. It is not a medical device and does not diagnose, treat, cure, or prevent any medical condition.
-      </p>
-    </div>
-  </section>
 
-  <footer>
 
