@@ -11,13 +11,15 @@
     body{background:#08121E;color:#E2E8F0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:1.6}
     a{text-decoration:none;color:inherit}
     .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-    header{position:sticky;top:0;z-index:50;background:rgba(8,18,30,.95);backdrop-filter:blur(10px);border-bottom:1px solid rgba(46,204,113,.2)}
-    .nav{display:flex;align-items:center;justify-content:space-between;padding:10px 20px;max-width:1040px;margin:0 auto}
-    .brand{display:flex;align-items:center}
-    .btn-top{background:#2ECC71;color:#08121E;padding:9px 18px;border-radius:99px;font-weight:800;font-size:12px;box-shadow:0 4px 16px rgba(46,204,113,.25)}
+    header{position:sticky;top:0;z-index:50;background:rgba(5,11,20,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(46,204,113,.22)}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:10px 18px;max-width:1040px;margin:0 auto}
+    .brand{display:flex;align-items:center;gap:10px}
+    .b-icon{width:42px;height:42px;border-radius:50%;overflow:hidden;background:#050B14;border:1.8px solid #2ECC71;box-shadow:0 0 16px rgba(46,204,113,.35);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+    .b-icon img{width:165%;height:165%;object-fit:contain;filter:invert(1) hue-rotate(180deg) contrast(1.25) brightness(1.15)}
+    .btn-top{background:#2ECC71;color:#08121E;padding:9px 16px;border-radius:99px;font-weight:800;font-size:12px;box-shadow:0 4px 16px rgba(46,204,113,.25);flex-shrink:0}
     .hero{text-align:center;padding:42px 20px 60px;background:radial-gradient(circle at 50% 15%,rgba(46,204,113,.16),#08121E 75%)}
-    .seal{width:146px;height:146px;margin:0 auto 22px;border-radius:50%;background:#fff;border:3px solid #2ECC71;box-shadow:0 0 40px rgba(46,204,113,.35);display:flex;align-items:center;justify-content:center;overflow:hidden;padding:10px}
-    .seal img{width:100%;height:100%;object-fit:contain}
+    .seal{width:176px;height:176px;margin:0 auto 24px;border-radius:50%;background:radial-gradient(circle,#0B1626 55%,#04080F 100%);border:2.5px solid #2ECC71;box-shadow:0 0 50px rgba(46,204,113,.32),inset 0 0 24px rgba(46,204,113,.18);display:flex;align-items:center;justify-content:center;overflow:hidden;padding:14px}
+    .seal img{width:100%;height:100%;object-fit:contain;filter:invert(1) hue-rotate(180deg) contrast(1.25) brightness(1.18)}
     .badge{display:inline-flex;align-items:center;gap:8px;padding:7px 16px;border-radius:99px;background:#112236;border:1px solid rgba(46,204,113,.3);color:#2ECC71;font-size:12px;font-weight:600;margin-bottom:18px}
     .dot{width:8px;height:8px;border-radius:50%;background:#2ECC71}
     h1{font-size:clamp(30px,6vw,50px);font-weight:900;color:#fff;line-height:1.15;margin-bottom:16px}
@@ -54,25 +56,27 @@
   <header>
     <div class="nav">
       <a href="index.html" class="brand" aria-label="ZNVX Wellness">
-        <!-- Custom Transparent Logo Wordmark matching official brand design -->
-        <svg width="168" height="46" viewBox="0 0 260 72" fill="none" xmlns="http://w3.org">
+        <!-- Circular Logo Icon -->
+        <div class="b-icon"><img src="ZVNX-logo-design.png" alt="ZNVX Icon" /></div>
+        <!-- Exact Logo-Style Wordmark Next to Icon -->
+        <svg width="144" height="44" viewBox="0 0 230 70" fill="none" xmlns="http://w3.org">
           <defs>
-            <linearGradient id="znvxGrad" x1="0" y1="0" x2="210" y2="0" gradientUnits="userSpaceOnUse">
+            <linearGradient id="znvxWord" x1="0" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
               <stop offset="0%" stop-color="#38BDF8"/>
-              <stop offset="50%" stop-color="#2ECC71"/>
+              <stop offset="55%" stop-color="#2ECC71"/>
               <stop offset="100%" stop-color="#A3E635"/>
             </linearGradient>
           </defs>
-          <!-- Leaf & Wellness Arc above X -->
-          <path d="M188 22C182 12 174 8 168 10C170 18 178 24 188 22Z" fill="#2ECC71"/>
-          <path d="M192 22C198 11 208 7 215 9C212 18 203 24 192 22Z" fill="#A3E635"/>
-          <circle cx="190" cy="8" r="3.5" fill="#2ECC71"/>
+          <!-- Leaves & Dot Perfectly Aligned Over X -->
+          <path d="M151 20C146 11 139 8 134 10C136 17 143 22 151 20Z" fill="#2ECC71"/>
+          <path d="M155 20C160 10 169 7 175 9C172 17 164 22 155 20Z" fill="#A3E635"/>
+          <circle cx="153" cy="7" r="3.2" fill="#2ECC71"/>
           <!-- ZNVX Stylized Letters -->
-          <text x="6" y="45" fill="url(#znvxGrad)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-weight="900" font-size="38" letter-spacing="4">ZNVX</text>
+          <text x="2" y="45" fill="url(#znvxWord)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-weight="900" font-size="37" letter-spacing="3.5">ZNVX</text>
           <!-- Flanking Lines & WELLNESS Subtitle -->
-          <line x1="8" y1="59" x2="34" y2="59" stroke="#2ECC71" stroke-width="1.8" stroke-linecap="round"/>
-          <text x="42" y="63" fill="#FFFFFF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-weight="700" font-size="12.5" letter-spacing="5.5">WELLNESS</text>
-          <line x1="176" y1="59" x2="202" y2="59" stroke="#2ECC71" stroke-width="1.8" stroke-linecap="round"/>
+          <line x1="3" y1="58" x2="26" y2="58" stroke="#2ECC71" stroke-width="1.8" stroke-linecap="round"/>
+          <text x="34" y="62" fill="#FFFFFF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-weight="700" font-size="12" letter-spacing="5">WELLNESS</text>
+          <line x1="158" y1="58" x2="181" y2="58" stroke="#2ECC71" stroke-width="1.8" stroke-linecap="round"/>
         </svg>
       </a>
       <a href="#contact" class="btn-top">Contact Us</a>
@@ -81,7 +85,8 @@
 
   <section class="hero">
     <div class="wrap">
-      <div class="seal"><img src="ZVNX-logo-design.png" alt="ZNVX Wellness" /></div>
+      <!-- Premium Black Emblem -->
+      <div class="seal"><img src="ZVNX-logo-design.png" alt="ZNVX Wellness International Pvt Ltd" /></div>
       <div class="badge"><span class="dot"></span>100% Offline Rust Acoustic Engine • Coming Soon</div>
       <h1>Deep Calm, Better Sleep &amp;<br><span class="grad">Pure Acoustic Focus.</span></h1>
       <p>Engineered by <strong>ZNVX Wellness International Private Limited</strong>, our real-time mathematical soundscape engine adapts to your rhythm—without heavy audio files, cloud tracking, or ear fatigue.</p>
@@ -134,14 +139,3 @@
       <div class="c-grid">
         <div class="ibox"><div class="ilbl">Company</div><div class="ival">ZNVX Wellness International Private Limited</div></div>
         <div class="ibox"><div class="ilbl">Headquarters</div><div class="ival">Ahmedabad, Gujarat, India</div></div>
-        <div class="ibox"><div class="ilbl">Support Email</div><div class="ival">founder@znvxtech.com</div></div>
-      </div>
-      <a href="mailto:founder@znvxtech.com" class="mail-btn">Email Founder Directly →</a>
-      <p class="disc"><strong>Wellness Disclaimer:</strong> ZNVX Wellness is designed strictly for general relaxation, mindfulness, and acoustic comfort. It is not a medical device and does not diagnose, treat, cure, or prevent any medical condition.</p>
-    </div>
-  </section>
-
-  <footer>
-    <div>© 2026 ZNVX Wellness International Private Limited. All rights reserved.</div>
-    <div class="flinks">
-      <a href="index.html">Home</a>
